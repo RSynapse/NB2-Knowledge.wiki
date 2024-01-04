@@ -2,6 +2,10 @@
 
 Welcome to the GitHub Wiki of Narrative Buddy! This wiki provides additional information and resources related to the project.
 
+# Join us on discord at: https://discord.gg/pD8ER5N7
+
+I almost always online in Discord willing to help out sticking points.  This is currently beta!
+
 ## Table of Contents
 - [Creating an account](#creating-account)
 - [Getting Started](#getting-started)
