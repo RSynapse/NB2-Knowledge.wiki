@@ -4,9 +4,10 @@ Welcome to the GitHub Wiki of Narrative Buddy! This wiki provides additional inf
 
 # Join us on discord at: https://discord.gg/pD8ER5N7
 
-I almost always online in Discord willing to help out sticking points.  This is currently beta!
+We are almost always online in Discord willing to help out sticking points.  This is currently in beta and greatly value any feedback to make NB2 better!
 
 ## Table of Contents
+- [What is NB2]
 - [Creating an account](#creating-account)
 - [Getting Started](#getting-started)
 - [Security](#security)
@@ -15,8 +16,14 @@ I almost always online in Discord willing to help out sticking points.  This is 
 - [FAQ](#faq)
 - [Contributing](#contributing)
 
+## What is Narrative Buddy 2?
+Narrative Buddy was released in Spring 2023, capitalizing on AI tools to take plain language inputs and convert them into easy-to-read performance statements. The initial iteration proved wildly impactful, with over XXX thousand statements, XXX users, and XXX hours saved within XX days of release. As a result of its success and increasing usage, we paused NB1 and have taken the opportunity over the last 6 months to build upon it and re-release it as Narrative Buddy 2. 
+
+## Getting Started
+
 ## Creating an account
-Creating an account is pretty straightforward.  Go to the login menu at the top right of the menu bar and click login.  The login feature here will both register and log you in.
+Creating an account is pretty straightforward. On the site's splash page, simply click "Get Started" and create your account or sign in with Google. Once registered and logged in, you'll have immediate access to NB2's chat function, where you can provide any input on your activities or efforts and begin receiving narrative statements tailored to your needs. In order to log out, simply find the icon at the bottom of the expandable menu to your left, and log out. For future logins, you can click "Login" at the top right of the page banner. 
+
 ![](https://raw.githubusercontent.com/RSynapse/nb2/main/user_guide/account_creation_1.png?token=GHSAT0AAAAAACMEFRHHLWNEJSZMO26EEQ7UZMPPP3A)
 
 Currently, I only have google authentication working - please register via clicking the google link.
