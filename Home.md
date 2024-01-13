@@ -63,6 +63,9 @@ A: We created NB2 in order to enhance a user's ability to better communicate the
 ### Q: What is the "Grade" in NB's Statements Page?
 A: NB2 uses a proprietary algorithm to grade each narrative based on its ability to communicate Action, Impact, and Result. This is to help you assess, compare, and rank your narratives as you catalog your inputs. 
 
+### Q: How do I provide Feedback?
+A: Click on - [Contributing](#contributing) to find out more!
+
 ## Contributing
 
 As NB2 continues to develop, we greatly appreciate your feedback. You can submit feedback to us via Discord (https://discord.gg/pD8ER5N7) as well as via NB2's "Contact Us" page (https://narrative-buddy.com/contact-us/). Any input is valuable, but we're also open to but reports, feature requests, pull request process, etc. 
