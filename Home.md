@@ -64,7 +64,7 @@ A: We created NB2 in order to enhance a user's ability to better communicate the
 A: NB2 uses a proprietary algorithm to grade each narrative based on its ability to communicate Action, Impact, and Result. This is to help you assess, compare, and rank your narratives as you catalog your inputs. 
 
 ### Q: How do I provide Feedback?
-A: Click on - [Contributing](#contributing) to find out more!
+A: Click on [Contributing](#contributing) to find out more!
 
 ## Contributing
 
