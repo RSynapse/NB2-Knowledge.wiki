@@ -37,6 +37,9 @@ Narrative Statements developed in the "Chat" Page are automatically included in 
 ### Step 3. Exporting Statements
 If you are creating several narratives, NB2 allows you to manage and ultimately export them into groups. Simply select which statements you want to export by clicking the box to their left, and then click "Manage Statements" --> Send Statements --> Create New --> Document Title/Create Document. The new document will now appear in your "Documents" page with your selected statements.
 
+![image](https://github.com/RSynapse/NB2-Knowledge/assets/155495277/ca905a11-357b-4e31-829b-4dd026d559e2)
+
+
 ![](https://raw.githubusercontent.com/RSynapse/nb2/main/user_guide/account_creation_1.png?token=GHSAT0AAAAAACMEFRHHLWNEJSZMO26EEQ7UZMPPP3A)
 
 ### What gets stored?
