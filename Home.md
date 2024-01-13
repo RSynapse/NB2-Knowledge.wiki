@@ -24,15 +24,15 @@ Narrative Buddy was released in Spring 2023, capitalizing on AI tools to take pl
 ## Creating an account
 Creating an account is pretty straightforward. On the site's splash page, simply click "Get Started" and create your account or sign in with Google. Once registered and logged in, you'll have immediate access to NB2's chat function, where you can provide any input on your activities or efforts and begin receiving narrative statements tailored to your needs. In order to log out, simply find the icon at the bottom of the expandable menu to your left, and log out. For future logins, you can click "Login" at the top right of the page banner. 
 
-## Using Narrative Buddy 2
-### Crafting the Narrative
+## Using Narrative Buddy 2.0
+### Step 1. Crafting the Narrative
 NB2 is designed to take your inputs and provide structured narratives that better fit what you want to communicate. The inputs themselves can be statements, bullets, or general blurbs about activities, achievements, or challenges (e.g. "Led a team meeting focused on productivity improvements). After submitting your input, NB2 will process it to provide a structured statement for your review and editing. Each "Workshop" is built to develop a single narrative, which enables the user to sort and manage statements efficiently. 
 
 #### Example Inputs (Freeform vs Bullets)
 <img src="https://github.com/RSynapse/NB2-Knowledge/assets/155495277/6994c488-c715-434c-8275-267e32022120)" width="500"> <img src="https://github.com/RSynapse/NB2-Knowledge/assets/155495277/5721532b-2633-4519-b9f1-5953bd9f73b4)" width="500">
 
 ### Saving or Exporting
-Narrative Statements developed in the "Chat" Page are automatically included in the "Statements", which allow you to broadly review all statements developed so far. The statements page also includes an initial Grade of the statement itself, highlights of the narrative structures themselves, and labels for each. 
+Narrative Statements developed in the "Chat" Page are automatically included in the "Statements", which allow you to broadly review all statements developed so far. The statements page also includes an initial Grade of the statement itself, highlights of the narrative structures themselves, and labels for each.
 
 
 
@@ -51,9 +51,15 @@ The identifier is your email address, created and signed in are timestamps, and 
 
 Provide examples and code snippets to demonstrate how to use your project. Explain different use cases and configurations.
 
-## FAQ
+## Frequently Asked Questions
 
 We are building this based on user questions so fire away! Questions can be submitted via Feedback, Contact Us, or Discord's Text Channels (#help, #user-guides, #general-chat)
+
+### Q: Why create NB2?
+A: We created NB2 in order to enhance a user's ability to better communicate their efforts over time. Crafting narratives can be a time-intensive process, and with NB's use of AI, we aim to empower users in a way that saves time, showcases new ideas, and ultimately accelerates innovation in the workspace. 
+
+### Q: What is the "Grade" in NB's Statements Page?
+A: NB2 uses a proprietary algorithm to grade each narrative based on its ability to communicate Action, Impact, and Result. This is to help you assess, compare, and rank your narratives as you catalog your inputs. 
 
 ## Contributing
 
