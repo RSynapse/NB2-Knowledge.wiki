@@ -34,11 +34,12 @@ NB2 is designed to take your inputs and provide structured narratives that bette
 ### Step 2. Managing Your Statements
 Narrative Statements developed in the "Chat" Page are automatically included in the "Statements", which allow you to broadly review all statements developed so far. The statements page also includes an initial Grade of the statement itself, highlights of the narrative structures themselves, and labels for each. This lets you assess, compare, and rank narratives together as you develop them. 
 
+![image](https://github.com/RSynapse/NB2-Knowledge/assets/155495277/1cece469-2e75-4c38-a000-17627e2cc2b3)
+
 ### Step 3. Exporting Statements
 If you are creating several narratives, NB2 allows you to manage and ultimately export them into groups. Simply select which statements you want to export by clicking the box to their left, and then click "Manage Statements" --> Send Statements --> Create New --> Document Title/Create Document. The new document will now appear in your "Documents" page with your selected statements.
 
 ![image](https://github.com/RSynapse/NB2-Knowledge/assets/155495277/ca905a11-357b-4e31-829b-4dd026d559e2)
-
 
 ![](https://raw.githubusercontent.com/RSynapse/nb2/main/user_guide/account_creation_1.png?token=GHSAT0AAAAAACMEFRHHLWNEJSZMO26EEQ7UZMPPP3A)
 
@@ -47,9 +48,6 @@ Here is an image of what exactly gets stored when you register with your Gmail a
 ![](https://raw.githubusercontent.com/RSynapse/nb2/main/user_guide/account_creation_3.png?token=GHSAT0AAAAAACMEFRHGKUVG646GLKELKL66ZMPPVSQ)
 
 The identifier is your email address, created and signed in are timestamps, and finally the User ID is how I identify you throughout my database.  The only tangible links between you and your data are derived from the User UID that is connected to your email address.  If you feel like you need an extra layer of security or anonymity, make sure you use a Google account that does not have your name in it.
-## Getting Started
-
-
 
 ## Usage
 
