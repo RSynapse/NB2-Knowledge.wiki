@@ -41,8 +41,6 @@ If you are creating several narratives, NB2 allows you to manage and ultimately 
 
 ![image](https://github.com/RSynapse/NB2-Knowledge/assets/155495277/ca905a11-357b-4e31-829b-4dd026d559e2)
 
-![](https://raw.githubusercontent.com/RSynapse/nb2/main/user_guide/account_creation_1.png?token=GHSAT0AAAAAACMEFRHHLWNEJSZMO26EEQ7UZMPPP3A)
-
 ### What gets stored?
 Here is an image of what exactly gets stored when you register with your Gmail account.
 ![](https://raw.githubusercontent.com/RSynapse/nb2/main/user_guide/account_creation_3.png?token=GHSAT0AAAAAACMEFRHGKUVG646GLKELKL66ZMPPVSQ)
