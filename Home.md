@@ -2,7 +2,7 @@
 
 Welcome to the GitHub Wiki of Narrative Buddy 2! This wiki provides additional information and resources related to the project.
 
-# Join us on discord at: https://discord.gg/pD8ER5N7
+# Join us on our [Discord](https://discord.gg/pD8ER5N7)!
 
 We are almost always online in Discord willing to help out with sticking points.  This is currently in beta so we greatly value any feedback to make NB2 better!
 
@@ -68,7 +68,7 @@ A: Click on [Contributing](#contributing) to find out more!
 
 ## Contributing
 
-As NB2 continues to develop, we greatly appreciate your feedback. You can submit feedback to us via Discord (https://discord.gg/pD8ER5N7) as well as via NB2's "Contact Us" page (https://narrative-buddy.com/contact-us/). Any input is valuable, but we're also open to but reports, feature requests, pull request process, etc. 
+As NB2 continues to develop, we greatly appreciate your feedback. You can submit feedback to us via [Discord](https://discord.gg/pD8ER5N7) as well as via NB2's ["Contact Us"](https://narrative-buddy.com/contact-us/) page. Any input is valuable, but we're also open to but reports, feature requests, pull request process, etc. 
 
 Note: Submitting Feedback on Discord can be done via the #suggestions channel. If you're experiencing issues with your experience, the #trouble-ticket is our way of getting you support quickly. Simply follow the prompts and one of us we'll see the ticket and start trouble-shooting the issue. 
 
