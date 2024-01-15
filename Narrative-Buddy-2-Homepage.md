@@ -24,7 +24,7 @@ The original Narrative Buddy was released in Spring 2023, capitalizing on AI too
 Creating an account is pretty straightforward. On the site's splash page, simply click "Get Started" and create your account or sign in with Google. Once registered and logged in, you'll have immediate access to NB2's chat function, where you can provide any input on your activities or efforts and begin receiving narrative statements tailored to your needs. In order to log out, simply find the icon at the bottom of the expandable menu to your left, and log out. For future logins, you can click "Login" at the top right of the page banner. 
 
 # Using Narrative Buddy 2
-### Step 1. Crafting the Narrative
+## Step 1. Crafting the Narrative
 NB2 is designed to take your inputs and provide structured narratives that better fit what you want to communicate. The inputs themselves can be statements, bullets, or general blurbs about activities, achievements, or challenges (e.g. "Led a team meeting focused on productivity improvements). After submitting your input, NB2 will process it to provide a structured statement for your review and editing. Each "Workshop" is built to develop a single narrative, which enables the user to sort and manage statements efficiently. 
 
 #### Example Inputs (Freeform vs Bullets)
@@ -37,13 +37,13 @@ NB2 is designed to take your inputs and provide structured narratives that bette
 >Bullet Input
 
 
-### Step 2. Managing Your Statements
+## Step 2. Managing Your Statements
 Narrative Statements developed in the **"Chat"** Page are automatically included in the **"Statements"** page, which allow you to broadly review all statements developed so far. Here, you can also see NB2's initial **grade** of the narrative statement itself. NB2 also structures and highlights its narrative outputs according to Action (red), Impact (blue), and Result (green). This lets you assess, compare, and rank narratives together as you develop them. 
 
 <img src="https://github.com/RSynapse/NB2-Knowledge/assets/155495277/1cece469-2e75-4c38-a000-17627e2cc2b3)" width="1100"> 
 
-### Step 3. Exporting Statements
-If you are creating several narratives, NB2 allows you to manage and ultimately export them into groups. Simply select which statements you want to export by clicking the box to their left, and then click the options in 
+## Step 3. Exporting Statements
+If you are creating several narratives, NB2 allows you to manage and ultimately export them into groups. Simply select which statements you want to export by clicking the box to their left, and then click the options in below order.
 
 - Manage Statements
   - Send Statements
@@ -52,7 +52,6 @@ If you are creating several narratives, NB2 allows you to manage and ultimately 
 
 The new document will now appear in your "Documents" page with your selected statements.
 
-![image](https://github.com/RSynapse/NB2-Knowledge/assets/155495277/ca905a11-357b-4e31-829b-4dd026d559e2)
 <img src="https://github.com/RSynapse/NB2-Knowledge/assets/155495277/ca905a11-357b-4e31-829b-4dd026d559e2)" width="1100"> 
 
 ***
