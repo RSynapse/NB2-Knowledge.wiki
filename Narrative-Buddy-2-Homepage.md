@@ -38,7 +38,7 @@ NB2 is designed to take your inputs and provide structured narratives that bette
 
 
 ### Step 2. Managing Your Statements
-Narrative Statements developed in the "Chat" Page are automatically included in the "Statements", which allow you to broadly review all statements developed so far. The statements page also includes an initial Grade of the statement itself, highlights of the narrative structures themselves, and labels for each. This lets you assess, compare, and rank narratives together as you develop them. 
+Narrative Statements developed in the **"Chat"** Page are automatically included in the **"Statements"** page, which allow you to broadly review all statements developed so far. Here, you can also see NB2's initial **grade** of the narrative statement itself. NB2 also structures and highlights its narrative outputs according to <green>Action</green>, +Impact, and Result. This lets you assess, compare, and rank narratives together as you develop them. 
 
 ![image](https://github.com/RSynapse/NB2-Knowledge/assets/155495277/1cece469-2e75-4c38-a000-17627e2cc2b3)
 
@@ -69,6 +69,9 @@ A: NB2 uses a proprietary algorithm to grade each narrative based on its ability
 
 ### Q: How do I provide Feedback?
 A: Click on [Contributing](#contributing) to find out more!
+
+### What powers NB2? What other options do we have?
+A: By default, NB2 runs on the [GPT-3.5 Turbo](https://platform.openai.com/docs/models/gpt-3-5) Language Model. However, users have the options in **Settings** of also using Google [Bard](https://bard.google.com/faq) and Meta's [Llama-2 70B](https://ai.meta.com/llama/). As it stands, using Bard and Llama will result in slower returns within NB2, however this will be a continuing effort as those models mature. 
 
 ## Contributing
 
