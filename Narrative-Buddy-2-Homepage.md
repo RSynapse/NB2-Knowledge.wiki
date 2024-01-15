@@ -27,7 +27,7 @@ The original Narrative Buddy was released in Spring 2023, capitalizing on AI too
 ## Creating an account
 Creating an account is pretty straightforward. On the site's splash page, simply click "Get Started" and create your account or sign in with Google. Once registered and logged in, you'll have immediate access to NB2's chat function, where you can provide any input on your activities or efforts and begin receiving narrative statements tailored to your needs. In order to log out, simply find the icon at the bottom of the expandable menu to your left, and log out. For future logins, you can click "Login" at the top right of the page banner. 
 
-## Using Narrative Buddy 2
+# Using Narrative Buddy 2
 ### Step 1. Crafting the Narrative
 NB2 is designed to take your inputs and provide structured narratives that better fit what you want to communicate. The inputs themselves can be statements, bullets, or general blurbs about activities, achievements, or challenges (e.g. "Led a team meeting focused on productivity improvements). After submitting your input, NB2 will process it to provide a structured statement for your review and editing. Each "Workshop" is built to develop a single narrative, which enables the user to sort and manage statements efficiently. 
 
