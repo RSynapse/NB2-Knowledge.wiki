@@ -16,7 +16,8 @@ We are almost always online in Discord willing to help out with sticking points.
 - [FAQ](#faq)
 - [Contributing](#contributing)
 
-## What is Narrative Buddy 2?
+## What is Narrative Buddy 2? ![image](https://github.com/RSynapse/NB2-Knowledge/assets/155495277/50d86470-3df4-4e7d-bae5-fe4f910d7393)
+
 Narrative Buddy was released in Spring 2023, capitalizing on AI tools to take plain language inputs and convert them into easy-to-read performance statements. The initial iteration proved wildly impactful, with over XXX thousand statements, XXX users, and XXX hours saved within XX days of release. As a result of its success and increasing usage, we paused NB1 and have taken the opportunity over the last 6 months to build upon it and re-release it as Narrative Buddy 2. 
 
 # Getting Started
@@ -29,7 +30,14 @@ Creating an account is pretty straightforward. On the site's splash page, simply
 NB2 is designed to take your inputs and provide structured narratives that better fit what you want to communicate. The inputs themselves can be statements, bullets, or general blurbs about activities, achievements, or challenges (e.g. "Led a team meeting focused on productivity improvements). After submitting your input, NB2 will process it to provide a structured statement for your review and editing. Each "Workshop" is built to develop a single narrative, which enables the user to sort and manage statements efficiently. 
 
 #### Example Inputs (Freeform vs Bullets)
-<img src="https://github.com/RSynapse/NB2-Knowledge/assets/155495277/6994c488-c715-434c-8275-267e32022120)" width="500"> <img src="https://github.com/RSynapse/NB2-Knowledge/assets/155495277/5721532b-2633-4519-b9f1-5953bd9f73b4)" width="500">
+<img src="https://github.com/RSynapse/NB2-Knowledge/assets/155495277/6994c488-c715-434c-8275-267e32022120)" width="500"> 
+
+>Freeform Input
+
+<img src="https://github.com/RSynapse/NB2-Knowledge/assets/155495277/5721532b-2633-4519-b9f1-5953bd9f73b4)" width="500">
+
+>Bullet Input
+
 
 ### Step 2. Managing Your Statements
 Narrative Statements developed in the "Chat" Page are automatically included in the "Statements", which allow you to broadly review all statements developed so far. The statements page also includes an initial Grade of the statement itself, highlights of the narrative structures themselves, and labels for each. This lets you assess, compare, and rank narratives together as you develop them. 
