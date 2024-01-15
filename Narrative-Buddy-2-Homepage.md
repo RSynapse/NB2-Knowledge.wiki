@@ -1,6 +1,6 @@
 Welcome to the GitHub Wiki of Narrative Buddy 2 (NB2)! This wiki provides information and resources related to the project.
 
-# Join us on our [Discord](https://discord.gg/pD8ER5N7)! 
+# Join us on our [Discord](https://discord.gg/pD8ER5N7)!  
 
 We are almost always online in Discord willing to help out with sticking points.  This is currently in beta so we greatly value any feedback to make NB2 better!
 
