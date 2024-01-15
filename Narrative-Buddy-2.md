@@ -1,5 +1,3 @@
-# Narrative Buddy 2 
-
 Welcome to the GitHub Wiki of Narrative Buddy 2 (NB2)! This wiki provides additional information and resources related to the project.
 
 # Join us on our [Discord](https://discord.gg/pD8ER5N7)! 
