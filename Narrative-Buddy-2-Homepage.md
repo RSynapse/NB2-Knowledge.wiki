@@ -4,10 +4,6 @@ Welcome to the GitHub Wiki of Narrative Buddy 2 (NB2)! This wiki provides additi
 
 We are almost always online in Discord willing to help out with sticking points.  This is currently in beta so we greatly value any feedback to make NB2 better!
 
-<span style="color: red;">action</span>
-<span style="color: green;">impact</span>
-<span style="color: blue;">result</span>
-
 ## Table of Contents
 - [What is NB2](#what-is-Narrative-Buddy-2)
 - [Creating an account](#creating-account)
@@ -51,10 +47,6 @@ If you are creating several narratives, NB2 allows you to manage and ultimately 
 
 ![image](https://github.com/RSynapse/NB2-Knowledge/assets/155495277/ca905a11-357b-4e31-829b-4dd026d559e2)
 
-## Usage
-
-Provide examples and code snippets to demonstrate how to use your project. Explain different use cases and configurations.
-
 ## Frequently Asked Questions
 
 We are building this based on user questions so fire away! Questions can be submitted via Feedback, Contact Us, or Discord's Text Channels (#help, #user-guides, #general-chat)
@@ -81,6 +73,10 @@ The identifier is your email address, created and signed in are timestamps, and 
 As NB2 continues to develop, we greatly appreciate your feedback. You can submit feedback to us via [Discord](https://discord.gg/pD8ER5N7) as well as via NB2's ["Contact Us"](https://narrative-buddy.com/contact-us/) page. Any input is valuable, but we're also open to but reports, feature requests, pull request process, etc. 
 
 Note: Submitting Feedback on Discord can be done via the #suggestions channel. If you're experiencing issues with your experience, the #trouble-ticket is our way of getting you support quickly. Simply follow the prompts and one of us we'll see the ticket and start trouble-shooting the issue. 
+
+## Usage
+
+Provide examples and code snippets to demonstrate how to use your project. Explain different use cases and configurations.
 
 ## License
 
