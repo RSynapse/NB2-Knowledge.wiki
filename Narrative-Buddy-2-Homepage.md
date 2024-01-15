@@ -68,7 +68,7 @@ A: Click on [Contributing](#contributing) to find out more!
 A: By default, NB2 runs on the [GPT-3.5 Turbo](https://platform.openai.com/docs/models/gpt-3-5) Language Model. However, users have the options in **Settings** of also using Google [Bard](https://bard.google.com/faq) and Meta's [Llama-2 70B](https://ai.meta.com/llama/). As it stands, using Bard and Llama will result in slower returns within NB2, however this will be a continuing effort as those models mature. 
 
 ### Q: What gets stored?
-Here is an image of what exactly gets stored when you register with your Gmail account.
+A: Here is an image of what exactly gets stored when you register with your Gmail account.
 ![](https://raw.githubusercontent.com/RSynapse/nb2/main/user_guide/account_creation_3.png?token=GHSAT0AAAAAACMEFRHGKUVG646GLKELKL66ZMPPVSQ)
 
 The identifier is your email address, created and signed in are timestamps, and finally the User ID is how I identify you throughout my database.  The only tangible links between you and your data are derived from the User UID that is connected to your email address.  If you feel like you need an extra layer of security or anonymity, make sure you use a Google account that does not have your name in it.
