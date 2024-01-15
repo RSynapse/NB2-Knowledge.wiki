@@ -40,12 +40,12 @@ NB2 is designed to take your inputs and provide structured narratives that bette
 ### Step 2. Managing Your Statements
 Narrative Statements developed in the **"Chat"** Page are automatically included in the **"Statements"** page, which allow you to broadly review all statements developed so far. Here, you can also see NB2's initial **grade** of the narrative statement itself. NB2 also structures and highlights its narrative outputs according to Action (red), Impact (blue), and Result (green). This lets you assess, compare, and rank narratives together as you develop them. 
 
-![image](https://github.com/RSynapse/NB2-Knowledge/assets/155495277/1cece469-2e75-4c38-a000-17627e2cc2b3)
+<img src="https://github.com/RSynapse/NB2-Knowledge/assets/155495277/1cece469-2e75-4c38-a000-17627e2cc2b3)" width="1100"> 
 
 ### Step 3. Exporting Statements
-If you are creating several narratives, NB2 allows you to manage and ultimately export them into groups. Simply select which statements you want to export by clicking the box to their left, and then click
+If you are creating several narratives, NB2 allows you to manage and ultimately export them into groups. Simply select which statements you want to export by clicking the box to their left, and then click the options in 
 
-- "Manage Statements"
+- Manage Statements
   - Send Statements
     - Create New
       - Document Title/Create Document. 
@@ -53,6 +53,9 @@ If you are creating several narratives, NB2 allows you to manage and ultimately 
 The new document will now appear in your "Documents" page with your selected statements.
 
 ![image](https://github.com/RSynapse/NB2-Knowledge/assets/155495277/ca905a11-357b-4e31-829b-4dd026d559e2)
+<img src="https://github.com/RSynapse/NB2-Knowledge/assets/155495277/ca905a11-357b-4e31-829b-4dd026d559e2)" width="1100"> 
+
+***
 
 # Frequently Asked Questions
 
@@ -88,3 +91,5 @@ Provide examples and code snippets to demonstrate how to use your project. Expla
 ## License
 
 Specify the license under which your project is distributed. You can use a simple statement or add the full license text.
+
+***
