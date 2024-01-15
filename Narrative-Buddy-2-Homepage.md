@@ -4,6 +4,10 @@ Welcome to the GitHub Wiki of Narrative Buddy 2 (NB2)! This wiki provides additi
 
 We are almost always online in Discord willing to help out with sticking points.  This is currently in beta so we greatly value any feedback to make NB2 better!
 
+<span style="color: red;">action</span>
+<span style="color: green;">impact</span>
+<span style="color: blue;">result</span>
+
 ## Table of Contents
 - [What is NB2](#what-is-Narrative-Buddy-2)
 - [Creating an account](#creating-account)
