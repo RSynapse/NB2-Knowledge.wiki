@@ -1,4 +1,4 @@
-# Narrative Buddy 2 (NB2) <img src="https://github.com/RSynapse/NB2-Knowledge/assets/155495277/50d86470-3df4-4e7d-bae5-fe4f910d7393)" width="100"> 
+# Narrative Buddy 2 (NB2) <img src="https://github.com/RSynapse/NB2-Knowledge/assets/155495277/50d86470-3df4-4e7d-bae5-fe4f910d7393)" width="200"> 
 
 Welcome to the GitHub Wiki of Narrative Buddy 2! This wiki provides additional information and resources related to the project.
 
