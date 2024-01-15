@@ -1,8 +1,8 @@
-# Narrative Buddy 2 (NB2) <img src="https://github.com/RSynapse/NB2-Knowledge/assets/155495277/50d86470-3df4-4e7d-bae5-fe4f910d7393)" width="200"> 
+# Narrative Buddy 2 
 
-Welcome to the GitHub Wiki of Narrative Buddy 2! This wiki provides additional information and resources related to the project.
+Welcome to the GitHub Wiki of Narrative Buddy 2 (NB2)! This wiki provides additional information and resources related to the project.
 
-# Join us on our [Discord](https://discord.gg/pD8ER5N7)!
+# Join us on our [Discord](https://discord.gg/pD8ER5N7)! 
 
 We are almost always online in Discord willing to help out with sticking points.  This is currently in beta so we greatly value any feedback to make NB2 better!
 
@@ -18,7 +18,7 @@ We are almost always online in Discord willing to help out with sticking points.
 
 ## What is Narrative Buddy 2? 
 
-Narrative Buddy was released in Spring 2023, capitalizing on AI tools to take plain language inputs and convert them into easy-to-read performance statements. The initial iteration proved wildly impactful, with over XXX thousand statements, XXX users, and XXX hours saved within XX days of release. As a result of its success and increasing usage, we paused NB1 and have taken the opportunity over the last 6 months to build upon it and re-release it as Narrative Buddy 2. 
+The original Narrative Buddy was released in Spring 2023, capitalizing on AI tools to take plain language inputs and convert them into easy-to-read performance statements. The initial iteration proved wildly impactful, with over XXX thousand statements, XXX users, and XXX hours saved within XX days of release. As a result of its success and increasing usage, we paused NB1 and have taken the opportunity over the last 6 months to build upon it and re-release it as Narrative Buddy 2. 
 
 # Getting Started
 
