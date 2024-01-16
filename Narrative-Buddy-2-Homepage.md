@@ -5,14 +5,15 @@ Welcome to the GitHub Wiki of Narrative Buddy 2 (NB2)! This wiki provides inform
 We are almost always online in Discord willing to help out with sticking points.  This is currently in beta so we greatly value any feedback to make NB2 better!
 
 ## Table of Contents
-- [What is NB2](#what-is-Narrative-Buddy-2)
-- [Creating an account](#creating-account)
+- [What is NB2?](#what-is-Narrative-Buddy-2)
 - [Getting Started](#getting-started)
+- [Creating an account](##creating-an-account)
 - [Security](#security)
 - [Grading](#grading-algorithm)
 - [Usage](#usage)
 - [FAQ](#faq)
 - [Contributing](#contributing)
+- [Release Notes](##Release-Notes)
 
 ## What is Narrative Buddy 2? 
 
