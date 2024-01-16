@@ -27,6 +27,9 @@ Creating an account is pretty straightforward. On the site's splash page, simply
 ## Step 1. Crafting the Narrative
 NB2 is designed to take your inputs and provide structured narratives that better fit what you want to communicate. The inputs themselves can be statements, bullets, or general blurbs about activities, achievements, or challenges (e.g. "Led a team meeting focused on productivity improvements). After submitting your input, NB2 will process it to provide a structured statement for your review and editing. Each "Workshop" is built to develop a single narrative, which enables the user to sort and manage statements efficiently. 
 
+> [!WARNING]
+> Practice good security practices -- Ensure that you are not entering classified or sensitive information. 
+
 #### Example Inputs (Freeform vs Bullets)
 <img src="https://github.com/RSynapse/NB2-Knowledge/assets/155495277/6994c488-c715-434c-8275-267e32022120)" width="500"> 
 
@@ -35,9 +38,6 @@ NB2 is designed to take your inputs and provide structured narratives that bette
 <img src="https://github.com/RSynapse/NB2-Knowledge/assets/155495277/5721532b-2633-4519-b9f1-5953bd9f73b4)" width="500">
 
 >Bullet Input
-
-> [!WARNING]
-> Practice good security practices -- Ensure that you are not entering classified or sensitive information. 
 
 ## Step 2. Managing Your Statements
 Narrative Statements developed in the **"Chat"** Page are automatically included in the **"Statements"** page, which allow you to broadly review all statements developed so far. Here, you can also see NB2's initial **grade** of the narrative statement itself. NB2 also structures and highlights its narrative outputs according to Action (red), Impact (blue), and Result (green). This lets you assess, compare, and rank narratives together as you develop them. 
