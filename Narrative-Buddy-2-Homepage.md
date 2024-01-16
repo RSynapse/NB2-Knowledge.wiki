@@ -36,7 +36,7 @@ NB2 is designed to take your inputs and provide structured narratives that bette
 
 >Bullet Input
 
-> [!CAUTION]
+> [!WARNING]
 > Practice good security practices -- Ensure that you are not entering classified or sensitive information. 
 
 ## Step 2. Managing Your Statements
