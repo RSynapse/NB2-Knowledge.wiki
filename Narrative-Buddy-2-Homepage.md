@@ -10,7 +10,7 @@ We are almost always online in Discord willing to help out with sticking points.
 - [Creating an account](##creating-an-account)
 - [Grading](#grading-algorithm)
 - [Usage](#usage)
-- [FAQ](#faq)
+- [FAQ](#frequently-asked-questions)
 - [Contributing](#contributing)
 - [Release Notes](##Release-Notes)
 
