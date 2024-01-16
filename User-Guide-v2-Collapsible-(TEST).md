@@ -6,7 +6,7 @@ We are almost always online in Discord willing to help out with sticking points.
 
 <details>
 
-<summary>What's NB2?</summary>
+<summary><b>What's NB2?</summary>
 
 The original Narrative Buddy was released in Spring 2023, capitalizing on AI tools to take plain language inputs and convert them into easy-to-read performance statements. The initial iteration proved wildly impactful, with over XXX thousand statements, XXX users, and XXX hours saved within XX days of release. As a result of its success and increasing usage, we paused NB1 and have taken the opportunity over the last 6 months to build upon it and re-release it as Narrative Buddy 2.
 
@@ -14,7 +14,7 @@ The original Narrative Buddy was released in Spring 2023, capitalizing on AI too
 
 <details> 
 
-<summary>Getting Started</summary>
+<summary><b>Getting Started</summary>
 
 ## Creating an account
 Creating an account is pretty straightforward. On the site's splash page, simply click "Get Started" and create your account or sign in with Google. Once registered and logged in, you'll have immediate access to NB2's chat function, where you can provide any input on your activities or efforts and begin receiving narrative statements tailored to your needs. In order to log out, simply find the icon at the bottom of the expandable menu to your left, and log out. For future logins, you can click "Login" at the top right of the page banner. 
@@ -23,7 +23,7 @@ Creating an account is pretty straightforward. On the site's splash page, simply
 
 <details> 
 
-<summary>Using Narrative Buddy 2</summary> 
+<summary><b>Using Narrative Buddy 2</summary> 
 
 ## Step 1. Crafting the Narrative
 NB2 is designed to take your inputs and provide structured narratives that better fit what you want to communicate. The inputs themselves can be statements, bullets, or general blurbs about activities, achievements, or challenges (e.g. "Led a team meeting focused on productivity improvements). After submitting your input, NB2 will process it to provide a structured statement for your review and editing. Each "Workshop" is built to develop a single narrative, which enables the user to sort and manage statements efficiently. 
@@ -61,7 +61,7 @@ The new document will now appear in your "Documents" page with your selected sta
 
 <details>
 
-<summary>Frequently Asked Questions</summary>
+<summary><b>Frequently Asked Questions</summary>
 
 
 We are building this based on user questions so fire away! Questions can be submitted via Feedback, Contact Us, or Discord's Text Channels (#help, #user-guides, #general-chat)
@@ -93,7 +93,7 @@ Note: Submitting Feedback on Discord can be done via the #suggestions channel. I
 
 <details>
 
-<summary>Administrivia?</summary>
+<summary><b>Administrivia?</summary>
 
 ## Usage
 
