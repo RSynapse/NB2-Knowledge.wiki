@@ -96,7 +96,7 @@ Specify the license under which your project is distributed. You can use a simpl
 
 ### 5 Jan 2024
 - Soft Opening of NB2
-- Release first draft of Wiki
+- Released first draft of Wiki
 - Linked NB2 homepage to Wiki/Discord/Contact Us
 - Built Feedback repositories
 
