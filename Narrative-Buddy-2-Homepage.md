@@ -8,7 +8,6 @@ We are almost always online in Discord willing to help out with sticking points.
 - [What is NB2?](#what-is-Narrative-Buddy-2)
 - [Getting Started](#getting-started)
 - [Creating an account](##creating-an-account)
-- [Security](#security)
 - [Grading](#grading-algorithm)
 - [Usage](#usage)
 - [FAQ](#faq)
