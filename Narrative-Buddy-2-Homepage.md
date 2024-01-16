@@ -36,6 +36,9 @@ NB2 is designed to take your inputs and provide structured narratives that bette
 
 >Bullet Input
 
+> [!CAUTION]
+> Practice good security practices -- Ensure that you are not entering classified or sensitive information. 
+
 ## Step 2. Managing Your Statements
 Narrative Statements developed in the **"Chat"** Page are automatically included in the **"Statements"** page, which allow you to broadly review all statements developed so far. Here, you can also see NB2's initial **grade** of the narrative statement itself. NB2 also structures and highlights its narrative outputs according to Action (red), Impact (blue), and Result (green). This lets you assess, compare, and rank narratives together as you develop them. 
 
