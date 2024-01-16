@@ -7,12 +7,12 @@ We are almost always online in Discord willing to help out with sticking points.
 ## Table of Contents
 - [What is NB2?](#what-is-Narrative-Buddy-2)
 - [Getting Started](#getting-started)
-- [Creating an account](##creating-an-account)
-- [Grading](#grading-algorithm)
-- [Usage](#usage)
+- [Creating an account](#creating-an-account)
+- [Managing Your Statements](#step-2-managing-your-statements)
+- [Exporting Statements](#step-3-exporting-statements)
 - [FAQ](#frequently-asked-questions)
 - [Contributing](#contributing)
-- [Release Notes](##Release-Notes)
+- [Release Notes](#Release-Notes)
 
 ## What is Narrative Buddy 2? 
 
