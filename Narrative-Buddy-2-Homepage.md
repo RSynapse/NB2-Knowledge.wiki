@@ -36,7 +36,6 @@ NB2 is designed to take your inputs and provide structured narratives that bette
 
 >Bullet Input
 
-
 ## Step 2. Managing Your Statements
 Narrative Statements developed in the **"Chat"** Page are automatically included in the **"Statements"** page, which allow you to broadly review all statements developed so far. Here, you can also see NB2's initial **grade** of the narrative statement itself. NB2 also structures and highlights its narrative outputs according to Action (red), Impact (blue), and Result (green). This lets you assess, compare, and rank narratives together as you develop them. 
 
@@ -83,6 +82,8 @@ As NB2 continues to develop, we greatly appreciate your feedback. You can submit
 
 Note: Submitting Feedback on Discord can be done via the #suggestions channel. If you're experiencing issues with your experience, the #trouble-ticket is our way of getting you support quickly. Simply follow the prompts and one of us we'll see the ticket and start trouble-shooting the issue. 
 
+# Administrivia
+
 ## Usage
 
 Provide examples and code snippets to demonstrate how to use your project. Explain different use cases and configurations.
@@ -91,4 +92,16 @@ Provide examples and code snippets to demonstrate how to use your project. Expla
 
 Specify the license under which your project is distributed. You can use a simple statement or add the full license text.
 
+## Release Notes
+
+### 5 Jan 2024
+- Soft Opening of NB2
+- Release first draft of Wiki
+- Linked NB2 homepage to Wiki/Discord/Contact Us
+- Built Feedback repositories
+
+### 19 Jan 2024
+** In Progress **
+
 ***
+
